@@ -1,0 +1,22 @@
+body {
+  background-color: #f7f9fc;
+}
+
+.list-group-item.active {
+  background-color: #388e3c !important;
+  border-color: #388e3c !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.list-group-item.active .text-muted {
+  color: #e0e0e0 !important;
+}
+
+.card .card-title+small {
+  font-size: 0.85em;
+  font-style: italic;
+  display: block;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
